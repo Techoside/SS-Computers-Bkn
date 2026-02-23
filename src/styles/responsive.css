@@ -1,0 +1,562 @@
+/* Mobile Responsive Utilities for SS Computer Admin Panel */
+
+/* Prevent horizontal overflow */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+/* Header/Navbar Responsive Fixes */
+.header-navbar {
+  max-width: 100vw;
+  overflow: visible;
+}
+
+.header-navbar .container-fluid,
+.header-navbar > div {
+  max-width: 100%;
+  overflow: visible;
+}
+
+/* Ensure navbar items don't overflow */
+.navbar-brand,
+.header-brand {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Table Responsive Wrapper */
+.table-responsive {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile-specific adjustments */
+@media (max-width: 768px) {
+  /* Header/Navbar mobile fixes */
+  .header-navbar {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+
+  .header-navbar .navbar-brand,
+  .header-navbar .header-brand {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .header-navbar .nav {
+    flex-wrap: nowrap !important;
+    white-space: nowrap;
+  }
+
+  /* Prevent dropdown menus from causing overflow */
+  .dropdown-menu {
+    position: fixed !important;
+    max-width: calc(100vw - 20px) !important;
+    max-height: calc(100vh - 100px) !important;
+    overflow-y: auto !important;
+    z-index: 1060 !important;
+  }
+
+  /* Ensure dropdowns can overflow containers */
+  .card {
+    overflow: visible !important;
+  }
+
+  .card-body {
+    overflow: visible !important;
+  }
+
+  .table-responsive {
+    overflow-x: auto !important;
+    overflow-y: visible !important;
+  }
+
+  /* Ensure main content is full width on mobile */
+  .main-content {
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+
+  /* Page containers */
+  .products-page,
+  .categories-page,
+  .appointments-page,
+  .sub-categories-page,
+  .dashboard-page {
+    padding: 1rem !important;
+  }
+
+  /* Page headers */
+  .page-header {
+    margin-bottom: 1.5rem !important;
+  }
+
+  .page-header .row {
+    row-gap: 1rem;
+  }
+
+  .page-title {
+    font-size: 1.5rem !important;
+  }
+
+  .page-subtitle {
+    font-size: 0.875rem !important;
+  }
+
+  /* Filter cards */
+  .card.mb-4 .card-body .row {
+    row-gap: 0.75rem;
+  }
+
+  /* Make filters stack on mobile */
+  .card.mb-4 .card-body .row .col-lg-4,
+  .card.mb-4 .card-body .row .col-lg-6 {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Tables */
+  .table-responsive {
+    margin: 0 -1rem;
+    padding: 0 1rem;
+    border: none;
+    position: relative;
+  }
+
+  .table {
+    font-size: 0.8rem !important;
+    min-width: 800px; /* Force horizontal scroll for tables */
+  }
+
+  .table th,
+  .table td {
+    padding: 0.5rem !important;
+    white-space: nowrap;
+  }
+
+  /* Make Actions column sticky on mobile */
+  .table th:last-child,
+  .table td:last-child {
+    position: sticky;
+    right: 0;
+    background-color: var(--card-bg);
+    box-shadow: -2px 0 4px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+    min-width: 60px;
+  }
+
+  .table thead th:last-child {
+    background-color: var(--bg-tertiary);
+    z-index: 11;
+  }
+
+  .table tbody tr:hover td:last-child {
+    background-color: var(--bg-tertiary);
+  }
+
+  /* Ensure action buttons are visible */
+  .table td:last-child .dropdown-toggle {
+    padding: 0.375rem 0.5rem;
+    font-size: 1rem;
+    min-width: 36px;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .table td:last-child .btn-group {
+    display: flex;
+    gap: 0.25rem;
+    flex-wrap: nowrap;
+  }
+
+  /* Fix dropdown menu positioning in tables */
+  .table td:last-child .dropdown-menu {
+    position: fixed !important;
+    transform: none !important;
+    top: auto !important;
+    left: auto !important;
+    right: 1rem !important;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+    z-index: 1060;
+  }
+
+  /* Ensure dropdown is visible and not cut off */
+  .table .dropdown {
+    position: static;
+  }
+
+  .table-responsive {
+    overflow: visible !important;
+  }
+
+  .card-body {
+    overflow: visible !important;
+  }
+
+  /* Stat cards */
+  .stat-card {
+    margin-bottom: 1rem !important;
+  }
+
+  .stat-card .stat-value,
+  .stat-card h3 {
+    font-size: 1.5rem !important;
+  }
+
+  .stat-card .stat-title,
+  .stat-card p {
+    font-size: 0.8rem !important;
+  }
+
+  /* Buttons in headers */
+  .page-header .btn {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  /* Action buttons in tables */
+  .btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  /* Modals */
+  .modal-dialog {
+    margin: 0.5rem;
+    max-width: calc(100% - 1rem);
+  }
+
+  .modal-content {
+    border-radius: 8px;
+  }
+
+  /* Forms in modals */
+  .modal-body .form-label {
+    font-size: 0.875rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .modal-body .form-control,
+  .modal-body .form-select {
+    font-size: 0.875rem;
+  }
+
+  /* Badges */
+  .badge {
+    font-size: 0.7rem !important;
+    padding: 0.25rem 0.5rem;
+  }
+
+  /* Dropdown menus */
+  .dropdown-menu {
+    font-size: 0.875rem;
+  }
+
+  /* Card headers */
+  .card-header h5 {
+    font-size: 1rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  /* Extra small devices */
+  .products-page,
+  .categories-page,
+  .appointments-page,
+  .sub-categories-page,
+  .dashboard-page {
+    padding: 0.75rem !important;
+  }
+
+  .page-title {
+    font-size: 1.25rem !important;
+  }
+
+  .page-subtitle {
+    font-size: 0.8rem !important;
+    display: none; /* Hide subtitle on very small screens */
+  }
+
+  /* Search inputs */
+  .input-group .form-control {
+    font-size: 0.875rem;
+  }
+
+  .input-group-text {
+    padding: 0.375rem 0.5rem;
+  }
+
+  /* Form selects */
+  .form-select {
+    font-size: 0.875rem;
+    padding: 0.375rem 1.75rem 0.375rem 0.5rem;
+  }
+
+  /* Tables - even more compact */
+  .table {
+    font-size: 0.75rem !important;
+    min-width: 700px;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.375rem !important;
+  }
+
+  /* Sticky Actions column on small mobile */
+  .table th:last-child,
+  .table td:last-child {
+    position: sticky;
+    right: 0;
+    background-color: var(--card-bg);
+    box-shadow: -3px 0 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    min-width: 50px;
+    max-width: 50px;
+    padding: 0.25rem !important;
+  }
+
+  .table thead th:last-child {
+    background-color: var(--bg-tertiary);
+    z-index: 11;
+    font-size: 0.7rem;
+  }
+
+  /* More prominent action buttons on small screens */
+  .table td:last-child .dropdown-toggle {
+    padding: 0.35rem 0.45rem !important;
+    font-size: 0.95rem;
+    min-width: 34px;
+    min-height: 34px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+  }
+
+  .table td:last-child .dropdown-toggle:hover {
+    background-color: var(--primary-dark);
+  }
+
+  /* Visual indicator for sticky column */
+  .table th:last-child::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      var(--primary-color),
+      transparent
+    );
+  }
+
+  /* Fix dropdown menus on small screens - bottom sheet style */
+  .table .dropdown-menu {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: auto !important;
+    transform: none !important;
+    max-height: 50vh !important;
+    overflow-y: auto !important;
+    min-width: auto !important;
+    width: 100% !important;
+    border-radius: 1rem 1rem 0 0 !important;
+    border: none !important;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15) !important;
+    margin: 0 !important;
+    font-size: 0.875rem !important;
+  }
+
+  .table .dropdown-menu .dropdown-item {
+    padding: 0.875rem 1.25rem !important;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .table .dropdown-menu .dropdown-item:last-child {
+    border-bottom: none;
+  }
+
+  /* Ensure table containers allow overflow for dropdowns */
+  .table-responsive {
+    overflow-x: auto !important;
+    overflow-y: visible !important;
+  }
+
+  /* Hide scroll indicator when dropdown is open */
+  .table-responsive:has(.dropdown-menu.show)::after {
+    display: none !important;
+  }
+
+  /* Images in tables */
+  .product-image,
+  .category-icon,
+  .category-image {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  /* Stat cards - simplified layout */
+  .stat-card .card-body {
+    padding: 0.75rem !important;
+  }
+
+  .stat-card .stat-icon {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 1rem !important;
+  }
+
+  .stat-card .stat-value,
+  .stat-card h3 {
+    font-size: 1.25rem !important;
+  }
+
+  .stat-card .stat-title,
+  .stat-card p {
+    font-size: 0.75rem !important;
+  }
+
+  /* Modal adjustments */
+  .modal-header {
+    padding: 0.75rem 1rem;
+  }
+
+  .modal-title {
+    font-size: 1.1rem;
+  }
+
+  .modal-body {
+    padding: 1rem;
+  }
+
+  .modal-footer {
+    padding: 0.75rem;
+  }
+
+  /* Button groups */
+  .btn-group .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  /* Alert messages */
+  .alert {
+    font-size: 0.875rem;
+    padding: 0.75rem;
+  }
+}
+
+/* Landscape mobile devices */
+@media (max-width: 768px) and (orientation: landscape) {
+  .page-header {
+    margin-bottom: 1rem !important;
+  }
+
+  .stat-card {
+    margin-bottom: 0.75rem !important;
+  }
+}
+
+/* Force responsive tables on all pages */
+.card .card-body .table,
+.table-container .table {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+/* Ensure cards don't overflow */
+.card {
+  overflow: hidden;
+}
+
+.card-body {
+  overflow-x: auto;
+}
+
+/* Touch-friendly action buttons */
+@media (hover: none) and (pointer: coarse) {
+  .btn {
+    min-height: 44px; /* iOS recommended touch target size */
+    min-width: 44px;
+  }
+
+  .nav-link {
+    min-height: 44px;
+  }
+
+  .dropdown-item {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* Prevent zoom on input focus (iOS) */
+@media (max-width: 576px) {
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="password"],
+  input[type="number"],
+  textarea,
+  select {
+    font-size: 16px !important; /* Prevents iOS zoom */
+  }
+}
+
+/* Horizontal scroll indicator for tables */
+@media (max-width: 768px) {
+  .table-responsive::after {
+    content: "← Scroll to see more →";
+    display: block;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    padding: 0.5rem;
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--bg-secondary) 20%,
+      var(--bg-secondary) 80%,
+      transparent
+    );
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .table-responsive::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .table-responsive::-webkit-scrollbar-track {
+    background: var(--bg-tertiary);
+    border-radius: 4px;
+  }
+
+  .table-responsive::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 4px;
+  }
+
+  .table-responsive::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+  }
+}

@@ -1,0 +1,319 @@
+/* Add Product Page Styles */
+.add-product-page {
+  padding: 1.5rem;
+  min-height: 100vh;
+}
+
+.add-product-page .page-header {
+  margin-bottom: 2rem;
+}
+
+.add-product-page .page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.add-product-page .page-subtitle {
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
+
+/* Go Back Button */
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-5px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.back-button:active {
+  transform: translateX(-3px);
+}
+
+/* Form Sections */
+.form-section {
+  margin-bottom: 2rem;
+}
+
+.form-section h5 {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Form Controls */
+.add-product-page .form-label {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.add-product-page .form-control,
+.add-product-page .form-select {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 0.6rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.add-product-page .form-control:focus,
+.add-product-page .form-select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.15);
+}
+
+.add-product-page textarea.form-control {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Image Preview Styles */
+.image-preview-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+  aspect-ratio: 1;
+  max-height: 120px;
+}
+
+.image-preview-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.image-preview-card .preview-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.image-preview-card .remove-image-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  opacity: 0.9;
+  transition: all 0.2s ease;
+}
+
+.image-preview-card .remove-image-btn:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.image-preview-wrapper {
+  position: relative;
+  background: #f8f9fa;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.image-preview-wrapper img {
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* Form Actions */
+.add-product-page .btn {
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* TinyMCE Editor Wrapper */
+.tinymce-wrapper {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.tinymce-wrapper:focus-within {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.15);
+}
+
+.tinymce-wrapper .tox-tinymce {
+  border: none !important;
+  border-radius: 8px;
+}
+
+.tinymce-wrapper .tox-toolbar {
+  background: #f8f9fa !important;
+  border-bottom: 1px solid #e9ecef !important;
+}
+
+.tinymce-wrapper .tox-editor-header {
+  border-bottom: 1px solid #e9ecef !important;
+}
+
+/* Badge for Optional Field */
+.add-product-page .badge {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  font-weight: 500;
+  vertical-align: middle;
+}
+
+.add-product-page .badge.bg-secondary {
+  background-color: #6c757d !important;
+}
+
+/* Form Actions */
+.add-product-page .btn {
+  border-radius: 8px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.add-product-page .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.add-product-page .btn:active {
+  transform: translateY(0);
+}
+
+.add-product-page .btn-primary {
+  background: var(--primary-color);
+  border: none;
+}
+
+.add-product-page .btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.add-product-page .btn-outline-secondary {
+  border-color: #6c757d;
+  color: #6c757d;
+}
+
+.add-product-page .btn-outline-secondary:hover {
+  background: #6c757d;
+  color: white;
+}
+
+/* Card Styling */
+.add-product-page .card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: none;
+}
+
+/* Alert Styling */
+.add-product-page .alert {
+  border-radius: 8px;
+  border: none;
+}
+
+.add-product-page .alert-info {
+  background-color: rgba(99, 102, 241, 0.1);
+  color: var(--primary-color);
+}
+
+/* Required Field Indicator */
+.text-danger {
+  color: #dc3545 !important;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .add-product-page {
+    padding: 1rem;
+  }
+
+  .add-product-page .page-title {
+    font-size: 1.5rem;
+  }
+
+  .add-product-page .page-header .d-flex {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 1rem !important;
+  }
+
+  .back-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .add-product-page .card {
+    border-radius: 8px;
+  }
+
+  .add-product-page .card-body {
+    padding: 1.5rem !important;
+  }
+
+  .form-section h5 {
+    font-size: 1rem;
+  }
+
+  /* Stack buttons vertically on mobile */
+  .add-product-page .d-flex.gap-2 {
+    flex-direction: column-reverse;
+  }
+
+  .add-product-page .d-flex.gap-2 .btn {
+    width: 100%;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .add-product-page .page-title {
+    font-size: 1.75rem;
+  }
+}
+
+/* Loading States */
+.add-product-page .spinner-border {
+  width: 1rem;
+  height: 1rem;
+  border-width: 2px;
+}
+
+/* Image upload disabled state */
+.add-product-page .form-control:disabled {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+}
+
+/* Smooth transitions */
+.add-product-page * {
+  transition: all 0.3s ease;
+}
+
+/* Focus visible for accessibility */
+.add-product-page .btn:focus-visible,
+.add-product-page .form-control:focus-visible,
+.add-product-page .form-select:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
